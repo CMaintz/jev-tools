@@ -15,7 +15,7 @@
   },
   "type": "module",
   "engines": {
-    "node": ">=22.1.0"
+    "node": ">=22.2.0"
   },
   "scripts": {
     "build": "ncc build src/main.ts -o dist --minify",
@@ -30,7 +30,7 @@
   },
   "devDependencies": {
     "@types/js-yaml": "^4.0.9",
-    "@vercel/ncc": "^0.38.4"
+    "@vercel/ncc": "^0.43.0"
   },
   "private": true
 }
